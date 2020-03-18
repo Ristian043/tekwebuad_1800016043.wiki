@@ -25,6 +25,7 @@
 # pada cmd ketik:
 # node -v
 # untuk melihat versi node js yang terinstall
+# v13.11.0
 # npm -v
 # untuk melihat versi npm yang terinstall
-![nodejs](file:///C:/Users/Windows%2010/Pictures/nodejs&npmVersion.JPG)
+# 6.13.7
