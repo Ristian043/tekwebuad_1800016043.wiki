@@ -29,3 +29,4 @@
 # npm -v
 # untuk melihat versi npm yang terinstall
 # 6.13.7
+![nodejs npmVersion](https://user-images.githubusercontent.com/62328072/76952184-4c2b8c80-693f-11ea-8a0e-1f6dff3588d0.JPG)
